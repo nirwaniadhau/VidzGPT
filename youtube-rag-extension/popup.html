@@ -1,0 +1,95 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>YouTube RAG Chatbot</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="brand">
+        <div class="logo"></div>
+        <div class="titleBox">
+          <div class="title">YouTube RAG Chatbot</div>
+          <div class="sub">Ask questions from the transcript</div>
+        </div>
+      </div>
+      <div class="pill" id="badge">Local</div>
+    </div>
+
+    <div class="card">
+      <div class="sectionTitle">Video</div>
+
+      <div class="btnRow">
+        <button class="btn btnPrimary" id="indexBtn">Index Current Video</button>
+      </div>
+
+      <input class="input" id="question" type="text" placeholder="Ask a question..." />
+
+      <div class="btnRow" style="margin-top: 10px;">
+        <button class="btn" id="askBtn">Ask</button>
+      </div>
+
+      <textarea class="answerBox" id="answer" placeholder="Answer will appear here..." readonly></textarea>
+
+      <div class="metaRow">
+        <div class="statusDot">
+          <div class="dot" id="statusDot"></div>
+          <span id="statusText">Ready</span>
+        </div>
+
+        <a class="smallLink" href="#" id="clearBtn">Clear</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>YouTube RAG Chatbot</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="brand">
+        <div class="logo"></div>
+        <div class="titleBox">
+          <div class="title">YouTube RAG Chatbot</div>
+          <div class="sub" id="videoHint">Loading video...</div>
+        </div>
+      </div>
+      <div class="pill" id="badge">Auto</div>
+    </div>
+
+    <div class="card">
+      <div class="chatArea" id="chatArea">
+        <!-- Messages will appear here -->
+      </div>
+
+      <div class="composer">
+        <input class="input" id="question" type="text" placeholder="Ask anything about this video..." />
+        <button class="sendBtn" id="sendBtn">➤</button>
+      </div>
+
+      <div class="metaRow">
+        <div class="statusDot">
+          <div class="dot" id="statusDot"></div>
+          <span id="statusText">Starting...</span>
+        </div>
+        <a class="smallLink" href="#" id="clearBtn">Clear</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
